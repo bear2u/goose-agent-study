@@ -1,0 +1,5 @@
+[package]
+name = "step00_rust_basics"
+version = "0.1.0"
+edition = "2021"
+description = "Sample Step 0: Rust 설치 및 실행 기본 - goose 학습 전제"

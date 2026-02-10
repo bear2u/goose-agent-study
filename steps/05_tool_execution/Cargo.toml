@@ -1,0 +1,8 @@
+[package]
+name = "step05_tool_execution"
+version = "0.1.0"
+edition = "2021"
+description = "Sample Step 5: Tool 실행 + Agent Loop - goose 학습"
+
+[dependencies]
+goose = { git = "https://github.com/block/goose" }

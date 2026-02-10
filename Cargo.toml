@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+    "steps/00_rust_basics",
+    "steps/01_message_conversation",
+    "steps/02_provider_trait",
+    "steps/03_simple_chat_loop",
+    "steps/04_tool_schema",
+    "steps/05_tool_execution",
+    "steps/06_recipe",
+    "steps/07_extension",
+]

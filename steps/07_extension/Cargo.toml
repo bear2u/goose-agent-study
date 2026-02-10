@@ -1,0 +1,8 @@
+[package]
+name = "step07_extension"
+version = "0.1.0"
+edition = "2021"
+description = "Sample Step 7: Extension - goose 학습"
+
+[dependencies]
+goose = { git = "https://github.com/block/goose" }

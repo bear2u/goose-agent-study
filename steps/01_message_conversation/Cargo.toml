@@ -1,0 +1,8 @@
+[package]
+name = "step01_message_conversation"
+version = "0.1.0"
+edition = "2021"
+description = "Sample Step 1: Message & Conversation - goose 학습"
+
+[dependencies]
+goose = { git = "https://github.com/block/goose" }

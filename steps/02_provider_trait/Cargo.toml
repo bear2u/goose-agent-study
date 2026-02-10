@@ -1,0 +1,8 @@
+[package]
+name = "step02_provider_trait"
+version = "0.1.0"
+edition = "2021"
+description = "Sample Step 2: Provider 트레이트 - goose 학습"
+
+[dependencies]
+goose = { git = "https://github.com/block/goose" }

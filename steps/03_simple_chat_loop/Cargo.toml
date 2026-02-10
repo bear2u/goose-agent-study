@@ -1,0 +1,8 @@
+[package]
+name = "step03_simple_chat_loop"
+version = "0.1.0"
+edition = "2021"
+description = "Sample Step 3: 단순 Chat Loop - goose 학습"
+
+[dependencies]
+goose = { git = "https://github.com/block/goose" }

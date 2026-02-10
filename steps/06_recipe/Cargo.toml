@@ -1,0 +1,8 @@
+[package]
+name = "step06_recipe"
+version = "0.1.0"
+edition = "2021"
+description = "Sample Step 6: Recipe - goose 학습"
+
+[dependencies]
+goose = { git = "https://github.com/block/goose" }
